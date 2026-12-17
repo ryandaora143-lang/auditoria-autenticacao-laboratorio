@@ -1,0 +1,7 @@
+# Metodologia
+
+1. Reconhecimento com Nmap, para mapear serviços e versões.
+2. Confirmação manual de credencial conhecida antes de qualquer ataque automatizado.
+3. Força bruta / password spraying com Medusa, priorizando credenciais documentadas do próprio ambiente antes de wordlists genéricas.
+4. Análise de risco de cada achado, com CVE quando aplicável.
+5. Documentação de mitigações para cada vulnerabilidade encontrada.

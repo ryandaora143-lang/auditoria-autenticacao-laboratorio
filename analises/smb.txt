@@ -1,0 +1,26 @@
+# Análise do Serviço SMB
+
+## 1. Objetivo
+Estudar o funcionamento do SMB e seus possíveis riscos de segurança.
+
+## 2. Funcionamento
+SMB (Server Message Block) é um protocolo utilizado para compartilhamento de arquivos, diretórios e recursos em redes.
+
+## 3. Aspectos de segurança
+- Compartilhamentos podem estar configurados com permissões inadequadas.
+- Acesso anônimo pode representar um risco.
+- Senhas fracas comprometem a segurança da autenticação.
+- Sistemas desatualizados podem apresentar vulnerabilidades.
+
+## 4. Evidências
+Pendente de análise prática.
+
+## 5. Riscos identificados
+Pendente de análise prática.
+
+## 6. Recomendações
+- Restringir permissões de compartilhamento.
+- Desabilitar acessos desnecessários.
+- Utilizar autenticação adequada.
+- Manter o serviço atualizado.
+- Monitorar registros de acesso.

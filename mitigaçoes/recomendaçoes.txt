@@ -1,0 +1,25 @@
+# Recomendações de Segurança
+
+## FTP
+- Preferir SFTP ou FTPS.
+- Restringir o acesso ao serviço.
+- Monitorar tentativas de autenticação.
+- Atualizar vsftpd para versão não vulnerável (corrige CVE-2011-2523).
+- Remover ou trocar a credencial padrão user/msfadmin.
+- Desabilitar FTP se não for estritamente necessário, ou usar SFTP (criptografado).
+
+## SMB
+- Revisar permissões dos compartilhamentos.
+- Desabilitar acessos desnecessários.
+- Manter o serviço atualizado.
+
+## HTTP
+- Utilizar HTTPS.
+- Implementar controles de acesso adequados.
+- Atualizar aplicações e servidores.
+
+## Autenticação
+- Utilizar senhas fortes e exclusivas.
+- Aplicar políticas de bloqueio e limitação de tentativas.
+- Monitorar eventos de autenticação.
+- Evitar exposição de credenciais em registros.

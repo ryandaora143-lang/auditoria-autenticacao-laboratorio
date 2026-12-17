@@ -1,0 +1,24 @@
+# Desafio 01 — Reconhecimento de Serviços
+
+## 1. Objetivo
+Identificar portas abertas e serviços disponíveis no Metasploitable 2.
+
+## 2. Ferramenta utilizada
+A preencher.
+
+## 3. Justificativa
+Por que escolhi essa ferramenta?
+
+## 4. Resultados
+Portas identificadas:
+Serviços encontrados:
+
+## 5. Interpretação
+O que significa uma porta aberta?
+O que descobri durante a atividade?
+
+## 6. Dificuldades
+Quais problemas encontrei e como resolvi?
+
+## 7. Conclusão
+O que aprendi com este desafio?

@@ -1,0 +1,19 @@
+# Reconhecimento do Laboratório
+
+## Objetivo
+Registrar os serviços identificados na máquina Metasploitable 2.
+
+## Informações coletadas
+
+| Informação | Resultado |
+|---|---|
+| Máquina analisada | Metasploitable 2 |
+| Endereço IP | Pendente |
+| Serviços identificados | Pendente |
+| Portas identificadas | Pendente |
+
+## Observações
+Os resultados serão preenchidos durante a etapa prática de reconhecimento, utilizando ferramentas de análise de rede.
+
+## Conclusão
+A análise permitirá identificar quais serviços estão disponíveis no laboratório e avaliar posteriormente seus riscos de segurança.

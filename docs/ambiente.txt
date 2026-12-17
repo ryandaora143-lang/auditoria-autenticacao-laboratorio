@@ -1,0 +1,9 @@
+# Ambiente
+
+| Item | Detalhe |
+|---|---|
+| Virtualização | VirtualBox |
+| Máquina de análise | Kali Linux (com DVWA instalado localmente, nível de segurança Low) |
+| Máquina alvo | Metasploitable 2 — IP 10.0.2.4 |
+| Rede | Internal Network (isolada, sem acesso à internet) |
+| Ferramentas | Nmap, Medusa, enum4linux, smbclient |

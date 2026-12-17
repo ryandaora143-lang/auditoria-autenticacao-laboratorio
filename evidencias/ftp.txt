@@ -1,0 +1,21 @@
+# Análise do Serviço FTP
+
+## 1. Objetivo
+Estudar o funcionamento do serviço FTP e identificar possíveis riscos de segurança relacionados à sua configuração e autenticação.
+
+## 2. Funcionamento
+FTP (File Transfer Protocol) é um protocolo utilizado para transferir arquivos entre um cliente e um servidor.
+
+## 3. Aspectos de segurança
+- O FTP tradicional não oferece criptografia por padrão.
+- Credenciais e dados podem trafegar sem proteção.
+- Configurações inadequadas podem permitir acessos não autorizados.
+
+## 5. Riscos identificados
+Pendente de análise prática.
+
+## 6. Recomendações
+- Preferir SFTP ou FTPS quando apropriado.
+- Restringir o acesso ao serviço.
+- Utilizar autenticação adequada.
+- Monitorar registros de acesso.

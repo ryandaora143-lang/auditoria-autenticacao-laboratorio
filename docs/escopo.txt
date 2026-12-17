@@ -1,0 +1,12 @@
+# Escopo
+
+## Dentro do escopo
+- Máquina Metasploitable 2 (IP 10.0.2.4), rodando em rede isolada (Internal Network, VirtualBox)
+- DVWA instalado localmente no Kali, usado como alvo do formulário web
+
+## Fora do escopo
+- Qualquer sistema fora da rede isolada do laboratório
+- Qualquer máquina ou serviço real, de terceiros, ou conectado à internet
+
+## Autorização
+Ambiente de laboratório pessoal, criado e controlado pelo próprio autor do projeto, sem nenhum sistema de terceiros envolvido.
